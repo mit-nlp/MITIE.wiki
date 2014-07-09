@@ -1,5 +1,5 @@
 # Named Entity Recognition Performance
-The model file that comes with MITIE (ner_model_just_conll.dat) gets an F1 score of 88.10 on the CoNLL 2003 NER task.  This is measured on the eng.testb test dataset.  The model was trained on the train/val data from the CoNLL 2003 task.  
+The [model file](https://sourceforge.net/projects/mitie/files/binaries/english_ner_model_just_conll.dat.bz2/download) that comes with MITIE gets an F1 score of 88.10 on the CoNLL 2003 NER task.  This is measured on the eng.testb test dataset.  The model was trained on the train/val data from the CoNLL 2003 task.  
 
 
 These results are comparable to other state-of-the-art NER systems like the [Stanford NER tool](http://nlp.stanford.edu/projects/project-ner.shtml).
