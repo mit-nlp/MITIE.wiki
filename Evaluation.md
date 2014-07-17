@@ -1,8 +1,9 @@
 # Named Entity Recognition Performance
-The [model file](https://sourceforge.net/projects/mitie/files/binaries/english_ner_model_just_conll.dat.bz2/download) that comes with MITIE gets an F1 score of 88.10 on the CoNLL 2003 NER task.  This is measured on the eng.testb test dataset.  The model was trained on the train/val data from the CoNLL 2003 task.  
-
+The English [model file](https://sourceforge.net/projects/mitie/files/binaries/english_ner_model_just_conll.dat.bz2/download) that comes with MITIE gets an F1 score of 88.10 on the CoNLL 2003 NER task.  This is measured on the eng.testb test dataset.  The model was trained on the train/val data from the CoNLL 2003 task.  
 
 These results are comparable to other state-of-the-art NER systems like the [Stanford NER tool](http://nlp.stanford.edu/projects/project-ner.shtml).
+
+The Spanish NER model gets a lower F1 score of 80.62 on the CoNLL 2002 NER task.  So its accuracy is noticeably worse than the English model.  However, this is comparable to other state-of-the-art NER models for Spanish.  
 
 # Named Entity Recognition Speed
 
