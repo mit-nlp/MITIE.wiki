@@ -8,4 +8,6 @@ The Spanish NER model gets a lower F1 score of 80.62 on the CoNLL 2002 NER task.
 # Named Entity Recognition Speed
 
 MITIE's NER implementation is designed for bulk data processing at high speeds. We measured this by running part of the English Gigaword corpus through MITIE and measuring the total processing time.  On a 2.40GHz Intel Xeon (E5-2665, single-threaded), MITIE is able to process 53,600 words per second.  This is significantly faster than most research NER systems available via open source licenses.
+
+A benchmark of speed/performance can be found here: http://gbowyer.freeshell.org/ner-perf.png. 
  
